@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="settings">
+            <button id="themeToggle" class="icon-btn" title="Toggle theme">🌙</button>
+        </div>
+
+        <section class="greeting-section">
+            <div class="time" id="time"></div>
+            <div class="date" id="date"></div>
+            <h1 class="greeting" id="greeting"></h1>
+            <input type="text" id="nameInput" placeholder="Enter your name..." maxlength="20">
+        </section>
+        <section class="timer-section">
+            <h2>Focus Timer</h2>
+            <div class="timer-display" id="timerDisplay">25:00</div>
+            <div class="timer-controls">
+                <button id="startBtn">Start</button>
+                <button id="stopBtn">Stop</button>
+                <button id="resetBtn">Reset</button>
+            </div>
+            <div class="timer-settings">
+                <label for="timerDuration">Duration (minutes):</label>
+                <input type="number" id="timerDuration" min="1" max="60" value="25">
+            </div>
+        </section>
+        <section class="todo-section">
+            <h2>To-Do List</h2>
+            <div class="todo-input">
+                <input type="text" id="todoInput" placeholder="Add a new task..." maxlength="100">
+                <button id="addTodoBtn">Add</button>
+            </div>
+            <ul id="todoList"></ul>
+        </section>
+
+        <section class="links-section">
+            <h2>Quick Links</h2>
+            <div class="link-input">
+                <input type="text" id="linkName" placeholder="Link name..." maxlength="30">
+                <input type="url" id="linkUrl" placeholder="https://example.com">
+                <button id="addLinkBtn">Add</button>
+            </div>
+            <div id="linksList"></div>
+        </section>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
